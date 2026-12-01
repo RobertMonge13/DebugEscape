@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Debug Escape - Rescata la Web</title>
+
+    <link rel="stylesheet"
+          href="estilos.css">
+
+</head>
+
+<body>
+
+
+    <main class="contenedor">
+
+
+        <header>
+
+            <h1>Debug Escape</h1>
+
+            <p>
+                Rescata la web conectando cada elemento
+                con su función correcta.
+            </p>
+
+        </header>
+
+
+        <section class="informacion-juego">
+
+            <div>
+                Puntaje:
+                <span id="puntaje">0</span>
+            </div>
+
+            <div>
+                Intentos:
+                <span id="intentos">0</span>
+            </div>
+
+            <div>
+                Tiempo:
+                <span id="tiempo">60</span>s
+            </div>
+
+        </section>
+
+
+        <section>
+
+            <p id="mensaje">
+                Selecciona dos cartas para comenzar.
+            </p>
+
+        </section>
+
+
+        <section id="tablero"
+                 class="tablero">
+
+            <!-- Las cartas se crearán con JavaScript -->
+
+        </section>
+
+
+        <button id="reiniciar">
+            Reiniciar juego
+        </button>
+
+
+    </main>
+
+
+    <script src="juego.js"></script>
+
+
+</body>
+
+</html>

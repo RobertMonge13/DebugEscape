@@ -1,0 +1,140 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: linear-gradient(135deg, #111827, #1e3a8a);
+    min-height: 100vh;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px;
+}
+
+.contenedor {
+    width: 100%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+header {
+    margin-bottom: 25px;
+}
+
+header h1 {
+    font-size: 42px;
+    margin-bottom: 10px;
+}
+
+header p {
+    color: #dbeafe;
+    font-size: 17px;
+}
+
+.informacion-juego {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-bottom: 20px;
+}
+
+.informacion-juego div {
+    background-color: rgba(255, 255, 255, 0.12);
+    padding: 12px 20px;
+    border-radius: 10px;
+    min-width: 130px;
+    font-weight: bold;
+}
+
+#mensaje {
+    margin-bottom: 20px;
+    font-size: 18px;
+    min-height: 25px;
+}
+
+.tablero {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.carta {
+    height: 120px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background-color: #2563eb;
+    color: white;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 15px;
+    transition: transform 0.3s,
+                background-color 0.3s,
+                box-shadow 0.3s;
+}
+
+.carta:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 18px rgba(0, 0, 0, 0.3);
+}
+
+.carta.oculta {
+    color: transparent;
+    background-color: #1d4ed8;
+}
+
+.carta.seleccionada {
+    background-color: #f59e0b;
+    color: white;
+    transform: scale(1.05);
+}
+
+.carta.correcta {
+    background-color: #16a34a;
+    color: white;
+    cursor: default;
+}
+
+.carta.incorrecta {
+    background-color: #dc2626;
+    color: white;
+}
+
+#reiniciar {
+    background-color: white;
+    color: #1e3a8a;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reiniciar:hover {
+    background-color: #dbeafe;
+    transform: scale(1.05);
+}
+
+@media (max-width: 700px) {
+
+    .tablero {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    .carta {
+        height: 100px;
+        font-size: 15px;
+    }
+}
